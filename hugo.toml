@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Digital Footprint Checkup"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Part of a checklist that includes passwords, old accounts and photos."
